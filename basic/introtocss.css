@@ -1,0 +1,40 @@
+/* universal selector */
+*{
+    background-color: rebeccapurple;
+}
+
+
+
+
+/* Element selector*/
+h4{
+    background-color: blueviolet;
+}
+
+/* class selector */
+.EXT{
+    color: azure;
+}
+ 
+
+/* id selector */
+#id1{
+    color: burlywood;
+}
+
+
+/* group selector */
+
+h5,h6,p{
+    color:beige;
+}
+/* attribute */
+input[type = "text"]{
+    border:  2px solid green;
+    padding: 4px;
+}
+/* psed */
+a:hover{
+    color: black;
+    
+}

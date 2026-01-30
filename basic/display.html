@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        height: 200px;
+        position: relative;
+    padding: 10px;
+
+    }
+    .relative{
+        background-color: aqua;
+        padding: 10px;
+        color: chocolate;
+        left: 200px;
+        top: 10px;
+
+
+    }
+    .absolute{
+        background-color: rgb(255, 64, 0);
+        padding: 10px;
+        right: 10px;
+        bottom: 10px;
+        position: absolute;
+    }
+    .fixed{
+        background-color: chartreuse;
+        padding: 10px;
+        color: cornsilk;
+    }
+    .display{
+        background-color: yellow;
+        padding: 10px;
+        margin: 5px;
+    }
+    .block{
+        display: block;
+        width: 120px;
+    }
+    .inline{
+        display: inline;
+        width: 120px;
+    }
+    .inline-block{
+        display: inline-block;
+        width: 120px;
+
+    }
+
+
+</style>
+
+<body>
+    <div class="main">
+        stay in normal can we move left or right
+        <div>
+            <div class="relative"></div>Relative
+
+            <div class="absolute">
+                u can remove from the normal position ,can we placed anywhere
+                absolute
+
+                <div class="fixed">fixed</div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- /display properties,block ,inline-block -->
+    </div>
+
+
+    <div class="display">
+
+        <div class="block">Block</div>
+        <!-- next line -->
+        <div class="inline">inline</div>
+        <!-- same line width height -->
+        <div class="inline-block">Inline block</div>
+
+
+    </div>
+</body>
+</html>
